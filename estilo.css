@@ -8,7 +8,11 @@ body {
     justify-content: center;
     align-items: center;
     min-height: 100vh; 
+<<<<<<< HEAD
     background-color: #f86565;
+=======
+    background-color: #ff0303;
+>>>>>>> c1cf3f1a5041617c46735897bf630cec987e125f
     margin: 0;
     font-family: Arial, sans-serif;
 }
